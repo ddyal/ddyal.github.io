@@ -11,7 +11,7 @@ permalink: /research/
 
 ## Working Papers
 
-[**Causal Inference for Aggregated Treatment**](\files/CCCD_2025.pdf) <br /> with Carolina Caetano, Gregorio Caetano, and Brantly Callaway <br /> 
+[**Causal Inference for Aggregated Treatment**](\files/CCCD_Aggregated_Treatment_Dec2026.pdf) <br /> with Carolina Caetano, Gregorio Caetano, and Brantly Callaway <br /> 
 *Submitted, 2025* [[arXiv](https://arxiv.org/abs/2506.22885)] [[Supplementary Appendix](/files/CCCD_Aggregated_Treatment_Supp.pdf)] [[Summary](/workingpapers/AggregatedTreatment.md)] 
 
 [**Beyond Parallel Trends: An Identification-Strategy-Robust Approach to Causal Inference with Panel Data**](\files/CDST_2025.pdf) <br /> with Brantly Callaway, Pedro H.C. Sant'Anna, and Emmanual Tsyawo <br /> 
